@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweety Wargantwar – Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand">SWEETY WARGANTWAR</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="main">
+  <section class="hero">
+    <div>
+      <h1 class="hero-title">I design & build human‑centred digital products.</h1>
+      <p class="hero-subtitle">
+        Full Stack Developer and UI/UX Designer based in Ottawa, crafting intuitive experiences
+        with Vue, React, TypeScript and thoughtful UX processes.
+      </p>
+      <button class="primary-btn" onclick="window.location.href='projects.html'">
+        View selected work <span>↗</span>
+      </button>
+      <p class="tagline">Currently available for UX / product design and frontend roles.</p>
+    </div>
+    <div class="hero-card">
+      <h2>Currently</h2>
+      <p>
+        Full Stack Developer at <strong>Bell Canada</strong>, architecting the Service Fulfilment
+        User Interface (SFUI) — a SPA that helps agents manage provisioning and service changes.
+      </p>
+      <span class="hero-tag">Telecom · Network Automation · Enterprise UX</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-subtitle">Snapshot</div>
+    <h2>What I focus on</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Product & UX Design</h3>
+        <p>
+          Mapping complex workflows, defining user journeys, and creating wireframes and
+          prototypes that make enterprise tools feel simple and approachable.
+        </p>
+        <div>
+          <span class="badge">User flows</span>
+          <span class="badge">Wireframes</span>
+          <span class="badge">Figma</span>
+          <span class="badge">Usability testing</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Frontend Engineering</h3>
+        <p>
+          Building accessible, performant interfaces with modern JavaScript frameworks and clean,
+          maintainable architectures.
+        </p>
+        <div>
+          <span class="badge">Vue.js</span>
+          <span class="badge">React</span>
+          <span class="badge">TypeScript</span>
+          <span class="badge">SPA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-subtitle">Highlights</div>
+    <h2>Selected work</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Service Fulfilment UI (SFUI)</h3>
+        <div class="card-meta">Bell Canada · 2022 – Present</div>
+        <p>
+          A unified dashboard for service provisioning and inventory management, built as a
+          component-driven SPA using Vue and TypeScript.
+        </p>
+        <a href="projects.html#sfui">View details →</a>
+      </div>
+      <div class="card">
+        <h3>Creator Learning Platform</h3>
+        <div class="card-meta">Guide Web App · 2020 – 2022</div>
+        <p>
+          Web platform for creators to publish training content and for learners to follow
+          structured programs with video, text and interactions.
+        </p>
+        <a href="projects.html#guide">View details →</a>
+      </div>
+      <div class="card">
+        <h3>Accessible Quiz Games</h3>
+        <div class="card-meta">Hurix Digital · 2018 – 2019</div>
+        <p>
+          Accessible, multilingual e-learning modules designed for visually impaired learners
+          and global audiences.
+        </p>
+        <a href="projects.html#hurix">View details →</a>
+      </div>
+      <div class="card">
+        <h3>Bill Splitting App</h3>
+        <div class="card-meta">Celipa · React Native</div>
+        <p>
+          Mobile app to scan receipts, allocate items and split bills seamlessly between friends.
+        </p>
+        <a href="projects.html#celipa">View details →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div>© {year} Sweety Wargantwar. Built with love for clean, human‑centred interfaces.</div>
+</footer>
+
+<script>
+  document.body.innerHTML = document.body.innerHTML.replace('{year}', new Date().getFullYear());
+</script>
+</body>
+</html>

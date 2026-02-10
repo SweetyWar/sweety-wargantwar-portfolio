@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work – Sweety Wargantwar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="brand">SWEETY WARGANTWAR</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Work</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="main">
+  <section class="section">
+    <div class="section-subtitle">Work</div>
+    <h2>Selected projects</h2>
+    <p>
+      A closer look at some projects where I combined UX thinking with frontend engineering.
+      These are written in a light case-study style: context, problem, approach, and outcome.
+    </p>
+  </section>
+
+  <section class="section" id="sfui">
+    <div class="section-subtitle">Enterprise · Telecom</div>
+    <h2>Service Fulfilment User Interface (SFUI)</h2>
+    <p><strong>Role:</strong> Frontend lead · <strong>Company:</strong> Bell Canada · <strong>Stack:</strong> Vue 3, TypeScript, Sass, REST APIs, Docker</p>
+    <p><strong>Context</strong><br>
+      Provisioning and managing telecom services required agents to work across multiple legacy tools, manual workarounds, and complex rules.
+    </p>
+    <p><strong>Goal</strong><br>
+      Create a unified, responsive interface for managing service orders, inventory, and change requests in one place.
+    </p>
+    <p><strong>What I did</strong></p>
+    <ul>
+      <li>Architected the SFUI as a component-based SPA integrated with TMF641/638 APIs.</li>
+      <li>Designed and implemented inventory views, CRUD flows and advanced search for thousands of records.</li>
+      <li>Mapped backend error scenarios into guided UI flows for handling “kickouts” and SOCR processes.</li>
+      <li>Collaborated with product owners and backend teams in Agile sprints and code reviews.</li>
+    </ul>
+    <p><strong>Outcome</strong><br>
+      A single, consistent tool that reduces context switching for agents and supports future automation around service provisioning.
+    </p>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-subtitle">EdTech · Creator Tools</div>
+    <h2>Guide Web App – Creator Learning Platform</h2>
+    <p><strong>Role:</strong> UI/UX Software Engineer · <strong>Company:</strong> GuideApp</p>
+    <p><strong>Context</strong><br>
+      Creators needed a way to publish structured learning programs and learners needed a simple way to follow them.
+    </p>
+    <p><strong>What I did</strong></p>
+    <ul>
+      <li>Implemented responsive layouts and reusable components for course creation, discovery and tracking.</li>
+      <li>Collaborated with designers to translate Figma files into production-ready interfaces.</li>
+      <li>Focused on clear hierarchy, readable typography and navigation for different types of learners.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="celipa">
+    <div class="section-subtitle">Fintech · Mobile</div>
+    <h2>Celipa – Bill Splitting App</h2>
+    <p><strong>Role:</strong> Frontend developer · <strong>Platform:</strong> React Native</p>
+    <p><strong>Highlights</strong></p>
+    <ul>
+      <li>Implemented flows for scanning receipts, assigning line items and splitting totals across friends.</li>
+      <li>Designed interaction patterns that make complex math feel light and social.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="hurix">
+    <div class="section-subtitle">Accessibility · E‑learning</div>
+    <h2>Accessible Quiz Games & Onboarding</h2>
+    <p><strong>Role:</strong> UI Developer · <strong>Company:</strong> Hurix Digital</p>
+    <p><strong>Highlights</strong></p>
+    <ul>
+      <li>Developed accessible quiz games compatible with screen readers and keyboard navigation.</li>
+      <li>Built multilingual onboarding experiences for enterprise clients under tight timelines.</li>
+      <li>Helped win repeat business and received recognition such as Star of the Quarter.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div>© {year} Sweety Wargantwar. Work – selected projects.</div>
+</footer>
+<script>
+  document.body.innerHTML = document.body.innerHTML.replace('{year}', new Date().getFullYear());
+</script>
+</body>
+</html>
